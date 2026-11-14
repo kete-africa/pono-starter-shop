@@ -1,0 +1,9 @@
+node_modules
+dist
+.output
+.netlify
+.tanstack
+.env
+.env.*
+!.env.example
+src/routeTree.gen.ts

@@ -1,0 +1,9 @@
+id: shop
+category: commerce
+name: { fr: Boutique en ligne, en: Online shop }
+description:
+  fr: Catalogue, panier, paiement mobile money et carte, suivi des commandes, back-office.
+  en: Catalogue, cart, mobile money and card payment, order tracking, back office.
+stack: [TanStack Start, Neon, Moneroo, Netlify]
+skills: [pono-basics, no-secrets, pono-stack, feature-architecture, impeccable, safe-migrations, auth, payments, emails, supabase-postgres-best-practices, moneroo-payments, frontend-design, webapp-testing]
+needs: [hosting, database, payments, emails]

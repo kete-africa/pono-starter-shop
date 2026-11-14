@@ -1,0 +1,7 @@
+version: 1
+name: shop
+template: shop
+dev:
+  install: npx --yes pnpm@10 install
+  command: npx --yes pnpm@10 dev
+  port: 3000
