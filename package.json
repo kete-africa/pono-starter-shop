@@ -7,7 +7,9 @@
     "build": "vite build",
     "start": "node .output/server/index.mjs",
     "typecheck": "tsc --noEmit",
-    "migrate": "node scripts/migrate.mjs"
+    "migrate": "node scripts/migrate.mjs",
+    "shape": "node scripts/check-shape.mjs",
+    "check": "vite build && tsc --noEmit && node scripts/check-shape.mjs"
   },
   "dependencies": {
     "@tanstack/react-router": "^1.170.46",

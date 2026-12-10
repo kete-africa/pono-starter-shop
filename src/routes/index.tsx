@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import { createFileRoute } from '@tanstack/react-router';
 import { price, shop } from '@/content';
-import { useCart } from '@/lib/cart';
-import { listProducts } from '@/server/shop';
+import { useCart } from '@/features/cart';
+import { listProducts } from '@/features/catalog/server';
 
 export const Route = createFileRoute('/')({
   loader: () => listProducts(),

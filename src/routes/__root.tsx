@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import { createRootRoute, HeadContent, Link, Outlet, Scripts } from '@tanstack/react-router';
 import { shop } from '@/content';
-import css from '@/styles.css?url';
+import css from '@/design/styles.css?url';
 
 export const Route = createRootRoute({
   head: () => ({

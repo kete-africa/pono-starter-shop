@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=https://pono.kete.digital/v1/schema/plan-1.json
+# The plan of this project: phases, tasks, dates. The work is discussed in the tickets.
+version: 1
+goal: Vendre en ligne et encaisser
+phases:
+  - id: first
+    title: Première version
+    tasks: []
