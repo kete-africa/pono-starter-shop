@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { createFileRoute, useRouter } from '@tanstack/react-router';
 import { price, shop } from '@/content';
-import { orderStatus } from '@/server/shop';
+import { orderStatus } from '@/features/orders/server';
 
 export const Route = createFileRoute('/commande/$id')({
   loader: ({ params }) => orderStatus({ data: params.id }),

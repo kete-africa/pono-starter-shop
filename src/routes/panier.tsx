@@ -1,8 +1,9 @@
 import { useState, type FormEvent } from 'react';
 import { createFileRoute } from '@tanstack/react-router';
 import { price, shop } from '@/content';
-import { useCart } from '@/lib/cart';
-import { checkout, listProducts } from '@/server/shop';
+import { useCart } from '@/features/cart';
+import { listProducts } from '@/features/catalog/server';
+import { checkout } from '@/features/orders/server';
 
 export const Route = createFileRoute('/panier')({
   loader: () => listProducts(),

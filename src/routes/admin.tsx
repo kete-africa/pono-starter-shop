@@ -1,7 +1,7 @@
 import { useState, type FormEvent } from 'react';
 import { createFileRoute } from '@tanstack/react-router';
 import { price, shop } from '@/content';
-import { adminOrders } from '@/server/shop';
+import { adminOrders } from '@/features/admin/server';
 
 export const Route = createFileRoute('/admin')({
   head: () => ({ meta: [{ name: 'robots', content: 'noindex' }] }),
