@@ -14,7 +14,7 @@ function Catalogue() {
   const cart = useCart();
   const [added, setAdded] = useState<number | null>(null);
   return (
-    <section className="hero" style={{ paddingTop: 48 }}>
+    <section className="hero">
       <h1>{shop.tagline}</h1>
       <p>{shop.description}</p>
       <h2>{shop.catalogueTitle}</h2>
@@ -23,11 +23,11 @@ function Catalogue() {
       ) : (
         <div className="grid">
           {products.map((p) => (
-            <article className="card" key={p.id}>
-              {p.image && <img src={p.image} alt={p.name} style={{ width: '100%', borderRadius: 10 }} />}
+            <article className="card product" key={p.id}>
+              {p.image && <img src={p.image} alt={p.name} />}
               <h3>{p.name}</h3>
               <p>{p.description}</p>
-              <div className="row" style={{ justifyContent: 'space-between', marginTop: 14 }}>
+              <div className="row">
                 <strong>{price(p.price, p.currency)}</strong>
                 <button
                   type="button"
