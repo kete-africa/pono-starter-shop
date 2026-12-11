@@ -10,7 +10,8 @@
     "migrate": "node scripts/migrate.mjs",
     "shape": "node scripts/check-shape.mjs",
     "check": "vite build && tsc --noEmit && node scripts/check-shape.mjs && node scripts/check-design.mjs",
-    "design": "node scripts/check-design.mjs"
+    "design": "node scripts/check-design.mjs",
+    "design:tokens": "node scripts/design-tokens.mjs"
   },
   "dependencies": {
     "@tanstack/react-router": "^1.170.46",
@@ -27,7 +28,8 @@
     "@vitejs/plugin-react": "^6.3.0",
     "typescript": "^5.9.3",
     "vite": "^8.3.8",
-    "@types/pg": "^8.15.6"
+    "@types/pg": "^8.15.6",
+    "@google/design.md": "0.5.0"
   },
   "packageManager": "pnpm@10.20.0"
 }
