@@ -7,3 +7,4 @@ dist
 .env.*
 !.env.example
 src/routeTree.gen.ts
+src/design/tokens.css

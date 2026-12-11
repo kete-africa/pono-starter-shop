@@ -1,2 +1,3 @@
-/* The project's visual world: one line, changed from Pono or by hand. Worlds live in ./worlds/. */
+/* The project's visual world: the tokens (generated from DESIGN.md), then one world's layout. */
+@import './tokens.css';
 @import './worlds/classique.css';

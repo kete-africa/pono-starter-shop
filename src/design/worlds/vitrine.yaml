@@ -1,0 +1,67 @@
+# The tokens of the vitrine world, in DESIGN.md form. Choosing this world copies them into DESIGN.md.
+colors:
+  primary: "#0f3b2e"
+  on-primary: "#f2efe6"
+  secondary: "#c9a54a"
+  background: "#f2efe6"
+  surface: "#fbfaf5"
+  text: "#1a1a1a"
+  text-muted: "#55524a"
+  line: "#cfc8b6"
+typography:
+  headline-display:
+    fontFamily: Bodoni Moda
+    fontSize: 72px
+    fontWeight: 500
+    lineHeight: 1.02
+  headline-lg:
+    fontFamily: Bodoni Moda
+    fontSize: 34px
+    fontWeight: 500
+    lineHeight: 1.1
+  headline-md:
+    fontFamily: Bodoni Moda
+    fontSize: 26px
+    fontWeight: 600
+    lineHeight: 1.15
+  body-md:
+    fontFamily: Karla
+    fontSize: 16px
+    fontWeight: 400
+    lineHeight: 1.55
+  label-md:
+    fontFamily: Karla
+    fontSize: 12px
+    fontWeight: 700
+    lineHeight: 1.4
+    letterSpacing: 0.14em
+fonts:
+  Bodoni Moda: "ital,opsz,wght@0,6..96,400..900;1,6..96,400..900"
+  Karla: "wght@400;500;700"
+rounded:
+  none: 0px
+  md: 0px
+components:
+  page:
+    backgroundColor: "{colors.background}"
+    textColor: "{colors.text}"
+    typography: "{typography.body-md}"
+  page-muted:
+    backgroundColor: "{colors.background}"
+    textColor: "{colors.text-muted}"
+  card:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.text}"
+    rounded: "{rounded.none}"
+  divider:
+    backgroundColor: "{colors.line}"
+  shop-front:
+    backgroundColor: "{colors.primary}"
+    textColor: "{colors.secondary}"
+    typography: "{typography.headline-display}"
+  button-primary:
+    backgroundColor: "{colors.primary}"
+    textColor: "{colors.on-primary}"
+    typography: "{typography.label-md}"
+    rounded: "{rounded.none}"
+    padding: 12px
