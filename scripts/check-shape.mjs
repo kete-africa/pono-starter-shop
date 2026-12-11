@@ -21,7 +21,6 @@ const featuresDir = join(root, 'src/features');
 const features = existsSync(featuresDir)
   ? readdirSync(featuresDir).filter((f) => statSync(join(featuresDir, f)).isDirectory())
   : [];
-if (features.length === 0) problems.push('src/features/ has no feature folder.');
 for (const feature of features) {
   const readme = join(featuresDir, feature, 'README.md');
   if (!existsSync(readme)) problems.push(`src/features/${feature}/README.md is missing.`);
@@ -49,4 +48,8 @@ if (problems.length) {
   console.error(`The app shape is not respected (skill app-shape):\n- ${problems.join('\n- ')}`);
   process.exit(1);
 }
-console.log(`App shape respected: ${features.length} feature${features.length > 1 ? "s" : ""}, each with its README.`);
+console.log(
+  features.length
+    ? `App shape respected: ${features.length} feature${features.length > 1 ? "s" : ""}, each with its README.`
+    : "App shape respected: no feature yet; the first one goes in src/features/<name>/ with its README.",
+);
